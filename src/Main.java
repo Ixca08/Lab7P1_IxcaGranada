@@ -23,7 +23,7 @@ public class Main
             System.out.println("\n--- MENÚ ---");
             System.out.println("1. Estacion Metereologica");
             System.out.println("2. Combritz");
-            System.out.println("3. Opción tres");
+            System.out.println("3. Treasure Hunt");
             System.out.println("S. Salir");
             System.out.print("Elige una opción: ");
             
@@ -41,7 +41,8 @@ public class Main
                     break;
                 
                 case '3':
-                    System.out.println("Seleccionaste la opción 3");
+                    System.out.println("Treasure Hunt");
+                    TreasureHunt.ejecutar();
                     break;
                 
                 case 'S':
