@@ -22,7 +22,7 @@ public class Main
         do {
             System.out.println("\n--- MENÚ ---");
             System.out.println("1. Estacion Metereologica");
-            System.out.println("2. Opción dos");
+            System.out.println("2. Combritz");
             System.out.println("3. Opción tres");
             System.out.println("S. Salir");
             System.out.print("Elige una opción: ");
@@ -31,12 +31,13 @@ public class Main
             
             switch (opcion) {
                 case '1':
-                    System.out.println("Seleccionaste la opción 1");
+                    System.out.println(" Estacion meteorológica de Tegucigalpa");
                     Estacion.Ejecutar();
                     break;
                 
                 case '2':
-                    System.out.println("Seleccionaste la opción 2");
+                    System.out.println("Combritz");
+                    Combitriz.ejecutar();
                     break;
                 
                 case '3':
