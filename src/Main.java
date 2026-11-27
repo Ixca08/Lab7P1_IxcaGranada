@@ -1,3 +1,6 @@
+
+import java.util.Scanner;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
@@ -7,13 +10,48 @@
  *
  * @author Unitec
  */
-public class Main {
+public class Main
+{
 
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String[] args) {
-        // TODO code application logic here
+    
+    public static void main(String[] args) 
+    {
+        Scanner entrada = new Scanner(System.in);
+        char opcion;
+        
+        do {
+            System.out.println("\n--- MENÚ ---");
+            System.out.println("1. Estacion Metereologica");
+            System.out.println("2. Opción dos");
+            System.out.println("3. Opción tres");
+            System.out.println("S. Salir");
+            System.out.print("Elige una opción: ");
+            
+            opcion = Character.toUpperCase(entrada.next().charAt(0));
+            
+            switch (opcion) {
+                case '1':
+                    System.out.println("Seleccionaste la opción 1");
+                    Estacion.Ejecutar();
+                    break;
+                
+                case '2':
+                    System.out.println("Seleccionaste la opción 2");
+                    break;
+                
+                case '3':
+                    System.out.println("Seleccionaste la opción 3");
+                    break;
+                
+                case 'S':
+                    System.out.println("Saliendo...");
+                    break;
+                
+                default:
+                    System.out.println("Opción no válida");
+                    break;
+            }
+        } while (opcion != 'S');    
     }
     
 }
